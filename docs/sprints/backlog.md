@@ -347,6 +347,15 @@ fila 2 = 24–39 (30–33 son las 4 teclas de pulgar superiores), pulgares = 40�
   Lección: con la distribución española casi todo símbolo necesita una macro `ES_*`; el mod-morph
   resuelve las mayúsculas acentuadas sin tocar Windows.
 
+### Lecciones aprendidas (2026-11-13)
+- Hold-tap según la tecla: `balanced` + `require-prior-idle-ms` para pulgares de escritura; `tap-preferred`
+  para teclas de acción (pegar/copiar). Con `hold-preferred` se disparaba lo de mantener al encadenar teclas.
+- Los atajos de una capa van a la ventana activa: para herdr-app, un toque a HERDR (Win+1) la trae delante.
+  La solución completa será la lanzadera activando la ventana con F18 (#17).
+- Cada cambio del keymap arrastra: `kyria-layout.json` (sangría 1), PDF, artefacto, README y CLAUDE.md.
+- Implementar la propuesta y ajustar tras la prueba física funcionó mejor que validar cada detalle antes.
+- Firmware probado = etiqueta `fw-YYYY-MM-DD` → Release automática (primera: `fw-2026-11-13`).
+
 ---
 
 ## 📝 Historial de replanificaciones
