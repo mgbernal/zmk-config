@@ -1,7 +1,8 @@
 # zmk-config (Kyria) — Sprint Backlog
 
 **Última actualización:** 2026-11-13
-**Sprint activo:** Sprint 3 (Sprints 1 y 2 cerrados; falta la prueba física)
+**Sprint activo:** Sprint 3
+**Firmware probado:** `fw-2026-11-13` (commit `00f4c73`, Release en GitHub). El usuario lo probó en el teclado el 2026-11-13: todo OK.
 
 Leyenda: 🟢 PENDIENTE · 🟡 EN CURSO · 🔴 BLOQUEADO · ✅ HECHO
 
@@ -29,7 +30,7 @@ fila 2 = 24–39 (30–33 son las 4 teclas de pulgar superiores), pulgares = 40�
 
 ### #1 Mayúsculas accidentales y espacios perdidos (Espacio/Shift)
 - **Sprint:** 1
-- **Estado:** ✅ HECHO (2026-11-12) — commit `edc6311`. Hold-tap `smt` (balanced, require-prior-idle 125 ms, sin quick-tap) en Espacio, + y º. **Falta probarlo en el teclado** (test plan). Si las mayúsculas tras «. » cuestan, se baja `require-prior-idle-ms`.
+- **Estado:** ✅ HECHO (2026-11-12) — commit `edc6311`. Hold-tap `smt` (balanced, require-prior-idle 125 ms, sin quick-tap) en Espacio, + y º. Probado en el teclado el 2026-11-13: OK.
 - **Valor:** alto · **Coste:** S
 - **Descripción:** `&mt LSHFT SPACE` usa el modo por defecto `hold-preferred`. Al escribir rápido y
   pulsar la siguiente letra antes de soltar el espacio, ZMK lo toma como Shift: se pierde el espacio
@@ -109,7 +110,7 @@ fila 2 = 24–39 (30–33 son las 4 teclas de pulgar superiores), pulgares = 40�
 
 ### #6 Capa SYM accesible con el pulgar
 - **Sprint:** 2
-- **Estado:** ✅ HECHO (2026-11-12) — commit `c7118b5`. Disposición revisada por ergonomía (ver diagrama en `kyria.keymap`): lo que abre va en la izquierda y lo que cierra en la tecla espejo de la derecha; ¿? ( ) ¡! en la fila central con índice, medio y anular; @ y # en los índices. Falta la prueba física.
+- **Estado:** ✅ HECHO (2026-11-12) — commit `c7118b5`. Disposición revisada por ergonomía (ver diagrama en `kyria.keymap`): lo que abre va en la izquierda y lo que cierra en la tecla espejo de la derecha; ¿? ( ) ¡! en la fila central con índice, medio y anular; @ y # en los índices. Probado en el teclado el 2026-11-13: OK.
 - **Valor:** alto · **Coste:** M
 - **Descripción:** capa nueva de símbolos que se activa manteniendo el pulgar izquierdo interior
   (posición 41, ahora la tecla muerta «`», que pasa a esta capa). Propuesta inicial, a validar con
@@ -140,7 +141,7 @@ fila 2 = 24–39 (30–33 son las 4 teclas de pulgar superiores), pulgares = 40�
 
 ### #8 Arreglar la tecla de copiar/pegar
 - **Sprint:** 3 (movido desde el 2 el 2026-11-13)
-- **Estado:** ✅ HECHO (2026-11-13). Hold-tap propio `cpy` (`tap-preferred`, 250 ms) en la posición 31: tocar = Ctrl+V; solo copia si se mantiene ¼ s, aunque se pulse otra tecla antes. Cortar y deshacer no se añaden aquí: Ctrl+X/Ctrl+Z ya salen con el Ctrl de la esquina, y TEXT+X/V están reservadas para #9. **Falta la prueba física.**
+- **Estado:** ✅ HECHO (2026-11-13). Hold-tap propio `cpy` (`tap-preferred`, 250 ms) en la posición 31: tocar = Ctrl+V; solo copia si se mantiene ¼ s, aunque se pulse otra tecla antes. Cortar y deshacer no se añaden aquí: Ctrl+X/Ctrl+Z ya salen con el Ctrl de la esquina, y TEXT+X/V están reservadas para #9. Probado en el teclado el 2026-11-13: OK.
 - **Valor:** medio · **Coste:** S
 - **Descripción:** `&mt LC(C) LC(V)` en modo `hold-preferred` copia por error si se pulsa otra tecla
   durante el toque. Se cambia por un hold-tap `tap-preferred` (toque = pegar, mantener = copiar).
@@ -191,7 +192,7 @@ fila 2 = 24–39 (30–33 son las 4 teclas de pulgar superiores), pulgares = 40�
   - [x] Comprobar el orden de la barra lateral (captura del 2026-11-12)
   - [x] Confirmar qué hace F20 hoy → nada; se sustituye por Win+Alt+K
   - [x] 2026-11-12: Win+Alt+K también va en la capa base, en la tecla de arriba a la derecha (antes ç, que el usuario no usa)
-  - [ ] El usuario comprueba en una llamada que Win+Alt+K silencia el micro
+  - [x] El usuario comprueba en una llamada que Win+Alt+K silencia el micro (2026-11-13)
   - [ ] Proponer la colocación y validarla con el usuario
   - [ ] Implementar
 - **Test plan:** en una reunión de prueba, cada tecla hace su acción; en el chat, buscar y crear
@@ -201,7 +202,7 @@ fila 2 = 24–39 (30–33 son las 4 teclas de pulgar superiores), pulgares = 40�
 
 ### #11 Capa HERDR: cada acción de herdr-app con una sola tecla
 - **Sprint:** 3
-- **Estado:** ✅ HECHO (2026-11-13). Capa 6 `herdr_layer` con la propuesta tal cual; se activa con `ls_herdr` en la posición 49 (sustituye a Win derecho, avisa con F18 si `SENAL_CAPAS` = 1). Hoja 05 del PDF y `kyria-layout.json` actualizados. **Falta probarla en herdr-app** y ajustar lo que no guste.
+- **Estado:** ✅ HECHO (2026-11-13). Capa 6 `herdr_layer` con la propuesta tal cual; se activa con `ls_herdr` en la posición 49 (sustituye a Win derecho, avisa con F18 si `SENAL_CAPAS` = 1). Hoja 05 del PDF y `kyria-layout.json` actualizados. Probada en herdr-app el 2026-11-13: OK.
 - **Valor:** alto · **Coste:** M
 - **Datos:** `keys.json` del portátil (`C:\Users\mgbernal\.config\herdr-app\keys.json`), pegado
   por el usuario. **herdr-app no usa prefijo**: todo son acordes directos (Ctrl+Shift+…, Alt+…).
@@ -241,7 +242,7 @@ fila 2 = 24–39 (30–33 son las 4 teclas de pulgar superiores), pulgares = 40�
   - [x] Implementar la capa
   - [x] README, kyria-layout.json y PDF
   - [x] 2026-11-13: un toque a la tecla HERDR envía Win+1 y pone delante herdr-app (anclada la 1ª en la barra de tareas). Si ya está delante, Windows podría minimizarla: comprobarlo. Lo ideal es que la lanzadera active la ventana al recibir F18 (#17).
-  - [ ] Prueba en herdr-app
+  - [x] Prueba en herdr-app (2026-11-13)
 - **Test plan:** en herdr-app, cada tecla de la capa hace su acción.
 - **Ficheros:** `config/kyria.keymap`
 - **Añadido:** 2026-11-12
@@ -320,7 +321,7 @@ fila 2 = 24–39 (30–33 son las 4 teclas de pulgar superiores), pulgares = 40�
   - [x] Macros de capa para SYM, NUMS y TEXT
   - [x] ACC: el hold-tap `acc` usa `ls_acc` como binding de hold
   - [x] Comprobar con cpp que las dos variantes (0 y 1) expanden bien
-  - [ ] Flashear con 0 y comprobar que las capas funcionan igual que antes
+  - [x] Flashear con 0 y comprobar que las capas funcionan igual que antes (2026-11-13)
   - [ ] Cuando la lanzadera escuche y bloquee F13–F19: poner 1, compilar y probar en Teams, herdr-app y el navegador
 - **Ficheros:** config/kyria.keymap · **Depende de:** lanzadera mma
 - **Añadido:** 2026-11-13
