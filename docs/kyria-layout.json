@@ -2,7 +2,7 @@
  "name": "Kyria (zmk-config)",
  "os_layout": "Windows · Español",
  "source": "https://github.com/mgbernal/zmk-config/blob/master/config/kyria.keymap",
- "generated": "2026-11-13",
+ "generated": "2026-12-01",
  "geometry": {
   "units": "1u = una tecla",
   "width": 17.6,
@@ -2251,9 +2251,9 @@
    "keys": [
     {
      "pos": 0,
-     "label": null,
-     "hint": null,
-     "category": "trans"
+     "label": "Mapa",
+     "hint": "Alt+F6",
+     "category": "herdr"
     },
     {
      "pos": 1,
@@ -2323,9 +2323,9 @@
     },
     {
      "pos": 12,
-     "label": null,
-     "hint": null,
-     "category": "trans"
+     "label": "Taller",
+     "hint": "Alt+F7",
+     "category": "herdr"
     },
     {
      "pos": 13,

@@ -51,11 +51,11 @@
 
 #define LAYER_HERDR 6
 // herdr-app (mantener el pulgar exterior derecho). Mismos acordes que keys.json, sin prefijo.
-// |       |cabina|muro |equipo|métr.|layout|                                        |tab ← |tab → |agente↑|agente↓|paleta|barra |
-// |       |accio.|split→|split↓|frent.|naveg.|                                       |foco ←|foco ↓|foco ↑|foco → |      |      |
+// | mapa  |cabina|muro |equipo|métr.|layout|                                        |tab ← |tab → |agente↑|agente↓|paleta|barra |
+// |taller |accio.|split→|split↓|frent.|naveg.|                                       |foco ←|foco ↓|foco ↑|foco → |      |      |
 // |✕pesta.| zoom |✕panel|+pest.|renom.|+espac.|       |       |      |       |      |mover←|mover↓|mover↑|mover→ |      |      |
 //                     |      |      |      |        |       |      |       |        |     |       |      | [HERDR] |
-// Acordes: Alt+F1/F2/F3/F5 · Ctrl+Shift+L/O/E/Z/X/T/N/W/P/B · Alt+Shift+A/C/N · F2 · Ctrl+(Shift+)Tab ·
+// Acordes: Alt+F1/F2/F3/F5/F6/F7 · Ctrl+Shift+L/O/E/Z/X/T/N/W/P/B · Alt+Shift+A/C/N · F2 · Ctrl+(Shift+)Tab ·
 //          Alt+↑/↓ · Alt+H/J/K/L · Alt+Shift+H/J/K/L
 
 #include <behaviors.dtsi>
@@ -365,8 +365,8 @@
 		};
 		herdr_layer {
 			bindings = <
-	&trans           &kp LA(F1)       &kp LA(F2)       &kp LA(F3)       &kp LA(F5)       &kp LC(LS(L))                                     &kp LC(LS(TAB))  &kp LC(TAB)      &kp LA(UP)       &kp LA(DOWN)     &kp LC(LS(P))    &kp LC(LS(B))
-	&trans           &kp LA(LS(A))    &kp LC(LS(O))    &kp LC(LS(E))    &kp LA(LS(C))    &kp LA(LS(N))                                     &kp LA(H)        &kp LA(J)        &kp LA(K)        &kp LA(L)        &trans           &trans
+	&kp LA(F6)       &kp LA(F1)       &kp LA(F2)       &kp LA(F3)       &kp LA(F5)       &kp LC(LS(L))                                     &kp LC(LS(TAB))  &kp LC(TAB)      &kp LA(UP)       &kp LA(DOWN)     &kp LC(LS(P))    &kp LC(LS(B))
+	&kp LA(F7)       &kp LA(LS(A))    &kp LC(LS(O))    &kp LC(LS(E))    &kp LA(LS(C))    &kp LA(LS(N))                                     &kp LA(H)        &kp LA(J)        &kp LA(K)        &kp LA(L)        &trans           &trans
 	&kp LC(LS(W))    &kp LC(LS(Z))    &kp LC(LS(X))    &kp LC(LS(T))    &kp F2           &kp LC(LS(N))    &trans  &trans  &trans  &trans   &kp LA(LS(H))    &kp LA(LS(J))    &kp LA(LS(K))    &kp LA(LS(L))    &trans           &trans
 	                                  &trans           &trans           &trans           &trans           &trans  &trans  &trans  &trans   &trans           &trans
 			>;

@@ -1,6 +1,6 @@
 # zmk-config (Kyria) — Sprint Backlog
 
-**Última actualización:** 2026-11-13
+**Última actualización:** 2026-12-01
 **Sprint activo:** Sprint 3
 **Firmware probado:** `fw-2026-11-13` (commit `00f4c73`, Release en GitHub). El usuario lo probó en el teclado el 2026-11-13: todo OK.
 
@@ -326,6 +326,18 @@ fila 2 = 24–39 (30–33 son las 4 teclas de pulgar superiores), pulgares = 40�
 - **Ficheros:** config/kyria.keymap · **Depende de:** lanzadera mma
 - **Añadido:** 2026-11-13
 
+### #18 Capa HERDR: vistas Mapa y Taller
+- **Sprint:** 3 · **Estado:** 🟡 EN CURSO. Keymap hecho el 2026-12-01; falta compilar, flashear y probar
+- **Valor:** medio · **Coste:** S
+- **Descripción:** la cabina de mma tiene dos vistas nuevas desde el 13-nov: Mapa (Alt+F6) y Taller (Alt+F7). Van en la columna exterior izquierda de la capa HERDR, libre hasta ahora: Mapa en la posición 0 (junto a Cabina) y Taller en la 12 (junto a Acciones). Así las vistas siguen en la mano izquierda, que es la que queda libre mientras el pulgar derecho mantiene HERDR. La chuleta de la cabina (Alt+Shift+T, SPEC-CAB-03 de mma) avisaba con ⚠ de que faltaban.
+- **Subtareas:**
+  - [x] `kyria.keymap`: `&kp LA(F6)` en la 0 y `&kp LA(F7)` en la 12, con el diagrama y los acordes del comentario
+  - [x] `kyria-layout.json`, PDF (hoja 05) y artefacto «Mapa del Kyria»
+  - [ ] Push, compilar en GitHub Actions y flashear las dos mitades
+  - [ ] Probar en herdr-app: HERDR + esquina superior izquierda = Mapa; HERDR + Tab = Taller
+- **Ficheros:** config/kyria.keymap, docs/kyria-layout.json, docs/manual-kyria.pdf
+- **Añadido:** 2026-12-01
+
 ## 📅 Diferido
 
 - **Home row mods** (Ctrl, Alt, Win y Shift en la fila central): reducen las combinaciones, pero
@@ -369,3 +381,4 @@ fila 2 = 24–39 (30–33 son las 4 teclas de pulgar superiores), pulgares = 40�
   texto de mma.
 - 2026-11-12 — El `keys.json` real de herdr-app no tiene prefijo: #11 se rehace con acordes directos.
 - 2026-11-13 — Se cierra el Sprint 2. #8 (copiar/pegar) pasa al Sprint 3, a petición del usuario, y se hace junto con #11 (capa HERDR).
+- 2026-12-01 — Nuevo #18: Mapa y Taller en la capa HERDR (vistas nuevas de la cabina de mma).
