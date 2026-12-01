@@ -1289,8 +1289,8 @@
    ],
    "description": "Flechas y páginas en la mano derecha, multimedia y Bluetooth en la izquierda.",
    "notes": [
-    "Pendiente (#9): TEXT + Espacio = Win+Espacio, TEXT + V = historial del portapapeles, TEXT + R = recorte, TEXT + X = dictado.",
-    "Pendiente (#10): atajos de Teams, y F20 pasa a Win+Alt+K (silenciar el micro aunque Teams no esté delante).",
+    "Wispr Flow (#20): TEXT + X empieza y para el dictado manos libres (Win+Alt+M); TEXT + O mantenida es el Command Mode (seleccionas texto y dices qué cambiar); TEXT + B vuelve a pegar el último dictado.",
+    "Pendiente (#9): TEXT + Espacio = Win+Espacio, TEXT + V = historial del portapapeles, TEXT + R = recorte.",
     "Los clics de ratón están aquí, pero no hay movimiento del cursor (#12)."
    ],
    "test": null,
@@ -1351,9 +1351,9 @@
     },
     {
      "pos": 9,
-     "label": null,
-     "hint": null,
-     "category": "trans"
+     "label": "Orden",
+     "hint": "Wispr · mantener",
+     "category": "media"
     },
     {
      "pos": 10,
@@ -1453,9 +1453,9 @@
     },
     {
      "pos": 26,
-     "label": null,
-     "hint": null,
-     "category": "trans"
+     "label": "Manos libres",
+     "hint": "Wispr · Win+Alt+M",
+     "category": "media"
     },
     {
      "pos": 27,
@@ -1471,8 +1471,8 @@
     },
     {
      "pos": 29,
-     "label": "F20",
-     "hint": "→ Win+Alt+K",
+     "label": "Pegar dictado",
+     "hint": "Wispr · Alt+⇧+Z",
      "category": "media"
     },
     {

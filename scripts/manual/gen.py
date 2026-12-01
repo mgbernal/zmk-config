@@ -13,7 +13,8 @@ BASE = {k["pos"]: k for k in L["base"]["keys"]}
 OVR = {
     ("base", 11): ("MIC", "mant.: dictar"),
     ("base", 31): ("Pegar", "mant.: copiar"),
-    ("text", 29): ("F20", "sin uso"),
+    ("text", 29): ("Pegar", "dictado"),
+    ("text", 26): ("Manos", "libres"),
 }
 
 CAT = {  # relleno, borde, texto
@@ -220,6 +221,7 @@ p4 = """
       <tr><td>Volumen</td><td>TEXT + E / C · ⏯ TEXT + F</td></tr>
       <tr><td>Micro Teams</td><td><b>MIC</b> (Win+Alt+K)</td></tr>
       <tr><td>Dictar (Wispr Flow)</td><td>mantener <b>MIC</b> mientras hablas</td></tr>
+      <tr><td>Dictado largo / reescribir</td><td>TEXT + X (manos libres) · TEXT + O mantenida</td></tr>
     </table></section>
 </div>
 <div class="status">

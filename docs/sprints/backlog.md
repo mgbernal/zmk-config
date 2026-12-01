@@ -163,7 +163,7 @@ fila 2 = 24–39 (30–33 son las 4 teclas de pulgar superiores), pulgares = 40�
   - TEXT + Espacio (43/46) → **Win+Espacio**
   - TEXT + V (28) → Win+V (historial del portapapeles)
   - TEXT + R (4) → Win+Shift+S (recorte de pantalla)
-  - TEXT + X (26) → Win+H (dictado por voz, útil para notas)
+  - ~~TEXT + X (26) → Win+H (dictado por voz)~~ → sustituido por el manos libres de Wispr Flow (#20)
   - TEXT + G (17) → Win+. (emojis)
   - Pulgares de TEXT → Alt+Tab, Win+Tab y Win+L (bloquear), por definir
 - **Test plan:** probar cada atajo en Windows.
@@ -349,6 +349,21 @@ fila 2 = 24–39 (30–33 son las 4 teclas de pulgar superiores), pulgares = 40�
   - [ ] Push, compilar en GitHub Actions y flashear las dos mitades
   - [ ] Probar: toque = silencia en Teams; mantener y hablar = Wispr Flow dicta; comprobar que no se abre el menú Inicio al soltar
 - **Supuesto:** Wispr Flow conserva su atajo por defecto (Ctrl+Win). Si se cambió, hay que poner el mismo en el binding de hold.
+- **Ficheros:** config/kyria.keymap, docs/kyria-layout.json, docs/manual-kyria.pdf, scripts/manual/gen.py
+- **Añadido:** 2026-12-01
+
+### #20 Más funciones de Wispr Flow en la capa TEXT
+- **Sprint:** 3 · **Estado:** 🟡 EN CURSO. Keymap hecho el 2026-12-01; falta configurar Wispr, compilar, flashear y probar
+- **Valor:** medio · **Coste:** S
+- **Descripción:** sigue al #19.
+  - TEXT + X (26) → Win+Alt+M: manos libres, un toque empieza y otro para. El atajo de serie (Ctrl+Win+Espacio) empieza por Ctrl+Win, el de pulsar-para-hablar, y hay quien cuenta que se pisan, así que se le pone uno propio en Wispr.
+  - TEXT + O (9), mantenida → Ctrl+Win+Alt: Command Mode (atajo de serie). Se selecciona un texto y se dice qué cambiar.
+  - TEXT + B (29, antes F20 sin uso) → Alt+Shift+Z: pegar el último dictado (atajo de serie).
+- **Subtareas:**
+  - [x] `kyria.keymap`, `kyria-layout.json`, PDF, README y artefacto «Mapa del Kyria»
+  - [ ] En Wispr Flow (Ajustes → atajos), poner Win+Alt+M en Manos libres y quitar Ctrl+Win+Espacio
+  - [ ] Compilar, flashear y probar las tres teclas
+- **Supuesto:** Win+Alt+M no lo usa Windows ni Teams. Si Wispr lo rechaza o choca con algo, se cambia en los dos sitios.
 - **Ficheros:** config/kyria.keymap, docs/kyria-layout.json, docs/manual-kyria.pdf, scripts/manual/gen.py
 - **Añadido:** 2026-12-01
 

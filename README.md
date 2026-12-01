@@ -12,7 +12,7 @@ Mapa visual de todas las capas: [Mapa del Kyria](https://claude.ai/artifact/Q3eK
 |---|---|---|---|
 | 0 | Base | siempre | QWERTY con ñ y ´; arriba a la derecha, micro de Teams (Win+Alt+K); mantenida, dictado de Wispr Flow (Ctrl+Win) |
 | 1 | NUMS | mantener el pulgar NUMS (derecho) | números, F1–F12, teclado numérico |
-| 2 | TEXT | mantener una de las teclas TEXT (pulgares de arriba) | flechas, páginas, multimedia, Bluetooth |
+| 2 | TEXT | mantener una de las teclas TEXT (pulgares de arriba) | flechas, páginas, multimedia, Bluetooth; Wispr Flow (manos libres, Command Mode, pegar el último dictado) |
 | 3 | MOUSE | ninguna, de momento (ticket #12) | clics de ratón |
 | 4 | SYM | mantener el pulgar SYM (izquierdo, junto a Win) | todos los símbolos a una tecla |
 | 5 | ACC | mantener el pulgar º (derecho) | á é í ó ú ü ñ ¿, como AltGr en EE. UU.-Internacional |
