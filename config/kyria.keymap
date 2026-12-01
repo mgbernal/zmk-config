@@ -66,10 +66,11 @@
 #include <dt-bindings/zmk/pointing.h>
 #include "es_keys.h"
 
-// Aviso de capa al PC (ticket #17), para que la lanzadera de mma enseñe la chuleta de la capa activa.
+// Aviso de capa al PC (ticket #17), para que la chuleta del teclado de la cabina de mma
+// (Alt+Shift+T, SPEC-CAB-03) enseñe la capa activa.
 // Con 1, al activar una capa se envía F13 (SYM), F14 (NUMS), F15 (TEXT), F16 (ACC) o F18 (HERDR), y F19 al volver
 // a la base. F17 (MOUSE) queda reservada. Con 0, las teclas de capa funcionan como un &mo normal.
-// Se deja en 0 hasta que la lanzadera escuche y "se coma" esas teclas: si no, una terminal podría recibirlas
+// Se deja en 0 hasta que el oyente de mma en el portátil escuche y "se coma" esas teclas: si no, una terminal podría recibirlas
 // como texto basura.
 #define SENAL_CAPAS 0
 #if SENAL_CAPAS

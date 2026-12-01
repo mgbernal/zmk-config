@@ -333,7 +333,7 @@
    "notes": [
     "Hoy: los espacios ya no se convierten en Shift al escribir rápido. Solo son Shift si mantienes, pulsas otra tecla y la sueltas antes. Si vienes tecleando hace menos de 125 ms, siempre sale espacio.",
     "Hoy: la tecla del pulgar izquierdo que era ` ahora abre la capa SYM.",
-    "La tecla Win derecha se convertirá en la capa HERDR (ticket #11)."
+    "La tecla Win derecha es HERDR: un toque trae herdr-app delante (Win+1); mantenida abre la capa HERDR."
    ],
    "test": null,
    "keys": [

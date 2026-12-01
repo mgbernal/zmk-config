@@ -308,8 +308,8 @@ fila 2 = 24–39 (30–33 son las 4 teclas de pulgar superiores), pulgares = 40�
 - **Prueba física:** «Canción, pingüino, ¿Ómnibus? Él añadió más.»
 - **Ficheros:** config/kyria.keymap
 
-### #17 Avisar al PC de la capa activa (para la chuleta de la lanzadera mma)
-- **Sprint:** 3 · **Estado:** 🟡 EN CURSO. Firmware hecho el 2026-11-13; falta activarlo cuando la lanzadera escuche
+### #17 Avisar al PC de la capa activa (para la chuleta del teclado de la cabina mma)
+- **Sprint:** 3 · **Estado:** 🟡 EN CURSO. Firmware hecho el 2026-11-13; falta activarlo cuando el oyente de mma escuche
 - **Valor:** alto · **Coste:** M
 - **Descripción:** ZMK no le dice al PC qué capa está activa. Ahora las teclas de capa son macros
   (`ls_sym`, `ls_nums`, `ls_text`, `ls_acc`): `&mo` y, si `SENAL_CAPAS` = 1, un toque de F13 (SYM),
@@ -322,8 +322,9 @@ fila 2 = 24–39 (30–33 son las 4 teclas de pulgar superiores), pulgares = 40�
   - [x] ACC: el hold-tap `acc` usa `ls_acc` como binding de hold
   - [x] Comprobar con cpp que las dos variantes (0 y 1) expanden bien
   - [x] Flashear con 0 y comprobar que las capas funcionan igual que antes (2026-11-13)
-  - [ ] Cuando la lanzadera escuche y bloquee F13–F19: poner 1, compilar y probar en Teams, herdr-app y el navegador
-- **Ficheros:** config/kyria.keymap · **Depende de:** lanzadera mma
+  - [ ] Cuando el oyente de mma escuche y bloquee F13–F19: poner 1, compilar y probar en Teams, herdr-app y el navegador
+- **2026-12-01:** la chuleta ya existe, pero como ventana flotante de la cabina de mma (Alt+Shift+T, SPEC-CAB-03 F1), no en la lanzadera. El oyente es la F2 de esa spec: un proceso en el portátil que se come F13–F19 en cualquier aplicación y cambia la chuleta a la capa mantenida. Se decide después de usar la F1 una temporada.
+- **Ficheros:** config/kyria.keymap · **Depende de:** SPEC-CAB-03 F2 (mma)
 - **Añadido:** 2026-11-13
 
 ### #18 Capa HERDR: vistas Mapa y Taller
