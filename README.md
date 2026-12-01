@@ -10,7 +10,7 @@ Mapa visual de todas las capas: [Mapa del Kyria](https://claude.ai/artifact/Q3eK
 
 | Nº | Capa | Cómo se activa | Para qué |
 |---|---|---|---|
-| 0 | Base | siempre | QWERTY con ñ y ´; arriba a la derecha, micro de Teams (Win+Alt+K) |
+| 0 | Base | siempre | QWERTY con ñ y ´; arriba a la derecha, micro de Teams (Win+Alt+K); mantenida, dictado de Wispr Flow (Ctrl+Win) |
 | 1 | NUMS | mantener el pulgar NUMS (derecho) | números, F1–F12, teclado numérico |
 | 2 | TEXT | mantener una de las teclas TEXT (pulgares de arriba) | flechas, páginas, multimedia, Bluetooth |
 | 3 | MOUSE | ninguna, de momento (ticket #12) | clics de ratón |

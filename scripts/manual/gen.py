@@ -11,7 +11,7 @@ BASE = {k["pos"]: k for k in L["base"]["keys"]}
 
 # Ajustes de impresión (los datos del JSON llevan notas de pantalla o de planes).
 OVR = {
-    ("base", 11): ("MIC", "Win+Alt+K"),
+    ("base", 11): ("MIC", "mant.: dictar"),
     ("base", 31): ("Pegar", "mant.: copiar"),
     ("text", 29): ("F20", "sin uso"),
 }
@@ -219,6 +219,7 @@ p4 = """
       <tr><td>Captura</td><td>TEXT + T (Impr Pant)</td></tr>
       <tr><td>Volumen</td><td>TEXT + E / C · ⏯ TEXT + F</td></tr>
       <tr><td>Micro Teams</td><td><b>MIC</b> (Win+Alt+K)</td></tr>
+      <tr><td>Dictar (Wispr Flow)</td><td>mantener <b>MIC</b> mientras hablas</td></tr>
     </table></section>
 </div>
 <div class="status">

@@ -339,6 +339,19 @@ fila 2 = 24–39 (30–33 son las 4 teclas de pulgar superiores), pulgares = 40�
 - **Ficheros:** config/kyria.keymap, docs/kyria-layout.json, docs/manual-kyria.pdf
 - **Añadido:** 2026-12-01
 
+### #19 Dictado con Wispr Flow manteniendo la tecla MUTE
+- **Sprint:** 3 · **Estado:** 🟡 EN CURSO. Keymap hecho el 2026-12-01; falta compilar, flashear y probar
+- **Valor:** alto · **Coste:** S
+- **Descripción:** la tecla MUTE (posición 11, arriba a la derecha) pasa a ser un hold-tap `mic` (tap-preferred, 250 ms). Tocar sigue siendo Win+Alt+K (micro de Teams); mantener deja Ctrl+Win pulsados hasta soltar, que es el atajo por defecto de pulsar-para-hablar de Wispr Flow en Windows. Al soltar, Wispr Flow escribe el texto.
+- **Subtareas:**
+  - [x] `kyria.keymap`: behavior `mic` y `&mic LC(LGUI) LG(LA(K))` en la 11
+  - [x] `kyria-layout.json`, PDF, README, CLAUDE.md y artefacto «Mapa del Kyria»
+  - [ ] Push, compilar en GitHub Actions y flashear las dos mitades
+  - [ ] Probar: toque = silencia en Teams; mantener y hablar = Wispr Flow dicta; comprobar que no se abre el menú Inicio al soltar
+- **Supuesto:** Wispr Flow conserva su atajo por defecto (Ctrl+Win). Si se cambió, hay que poner el mismo en el binding de hold.
+- **Ficheros:** config/kyria.keymap, docs/kyria-layout.json, docs/manual-kyria.pdf, scripts/manual/gen.py
+- **Añadido:** 2026-12-01
+
 ## 📅 Diferido
 
 - **Home row mods** (Ctrl, Alt, Win y Shift en la fila central): reducen las combinaciones, pero

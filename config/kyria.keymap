@@ -1,6 +1,7 @@
 #define DEFAULT 0
 // Lo que sale con la distribución española del sistema (entre paréntesis, el keycode US).
 // MUTE = Win+Alt+K: silencia/activa el micro de la llamada de Teams aunque Teams no esté delante (sustituye a ç, que no se usa).
+// MUTE mantenida (250 ms) = Ctrl+Win pulsados mientras dure: dictado de Wispr Flow (pulsar para hablar, soltar para escribir).
 // ---------------------------------------------------------------------------------------------------------------------------------
 // | ESC  |  Q  |  W  |  E   |  R  |  T    |                                                      |    Y    |   U   |  I    |  O   |   P   | MUTE  |
 // | TAB  |  A  |  S  |  D   |  F  |  G    |                                                      |    H    |   J   |  K    |  L   | ñ(;)  | ´(') |
@@ -132,6 +133,17 @@
         // Pegar/copiar (ticket #8): tap-preferred = solo es "mantener" si pasan 250 ms,
         // aunque se pulse otra tecla antes. Así un toque rápido nunca copia por error.
         cpy: copy_paste {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "tap-preferred";
+            tapping-term-ms = <250>;
+            bindings = <&kp>, <&kp>;
+        };
+
+        // MUTE / dictado: tocar = Win+Alt+K (micro de Teams); mantener 250 ms = Ctrl+Win
+        // pulsados hasta soltar, el atajo de pulsar-para-hablar de Wispr Flow.
+        // tap-preferred, como cpy: un toque rápido nunca arranca el dictado.
+        mic: mute_dictado {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "tap-preferred";
@@ -314,7 +326,7 @@
 	
 		default_layer {
 			bindings = <
-	&gresc  &kp Q &kp W &kp E &kp R &kp T                                                                &kp Y         &kp U          &kp I    &kp O   &kp P    &kp LG(LA(K))
+	&gresc  &kp Q &kp W &kp E &kp R &kp T                                                                &kp Y         &kp U          &kp I    &kp O   &kp P    &mic LC(LGUI) LG(LA(K))
 	&kp TAB  &kp A &kp S &kp D &kp F &kp G                                                               &kp H         &kp J          &kp K    &kp L   &kp SEMI &kp SQT
 	&kp LCTRL &kp Z &kp X &kp C &kp V &kp B         &ls_text   &cpy LC(C) LC(V)  &kp DEL  &ls_text &kp N         &kp M          &kp COMMA &kp DOT &kp FSLH &kp LCTRL 
 	               &kp LGUI &ls_sym &smt LALT RBKT &smt LSHFT SPACE   &kp RET       	 &kp BSPC &smt RSHFT SPACE   &acc LAYER_ACC GRAVE &ls_nums &hrd LAYER_HERDR LG(N1)

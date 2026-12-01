@@ -329,7 +329,7 @@
    "status": "activa",
    "activate": "Siempre activa.",
    "held_positions": [],
-   "description": "QWERTY con las teclas españolas en su sitio: ñ, la tilde (´) para los acentos. Arriba a la derecha, donde estaba la ç, va el botón del micro de Teams (Win+Alt+K). Los dos espacios hacen de Shift si los mantienes; + hace de Alt si lo mantienes; º abre la capa de acentos.",
+   "description": "QWERTY con las teclas españolas en su sitio: ñ, la tilde (´) para los acentos. Arriba a la derecha, donde estaba la ç, va el botón del micro de Teams (Win+Alt+K); si lo mantienes, dicta con Wispr Flow (Ctrl+Win mientras hablas). Los dos espacios hacen de Shift si los mantienes; + hace de Alt si lo mantienes; º abre la capa de acentos.",
    "notes": [
     "Hoy: los espacios ya no se convierten en Shift al escribir rápido. Solo son Shift si mantienes, pulsas otra tecla y la sueltas antes. Si vienes tecleando hace menos de 125 ms, siempre sale espacio.",
     "Hoy: la tecla del pulgar izquierdo que era ` ahora abre la capa SYM.",
@@ -406,7 +406,7 @@
     {
      "pos": 11,
      "label": "🎤",
-     "hint": "Win+Alt+K · micro",
+     "hint": "Win+Alt+K · micro · mant.: dictado",
      "category": "media"
     },
     {
